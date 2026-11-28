@@ -12,7 +12,7 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 | :--- | :--- | :--- | :---: |
 | [01-Email-Parser](./01-Email-Parser) | Email Parts Analyzer | `IndexOf`, `Substring`, `string.Concat` | Completed |
 | [02-Max-Adjacent-Gap](./02-Max-Adjacent-Gap) | Maximum Adjacent Difference | 1D Arrays, `for`, `Math.Max` / `Math.Min` | Completed |
-| [03-Digital-Wallet](./03-Digital-Wallet) | Interactive Digital Wallet | State loop (`while`), `switch`, `Math` | Pending |
+| [03-Digital-Wallet](./03-Digital-Wallet) | Interactive Digital Wallet | State loop (`while`), `switch`, `Math` | Completed |
 | [04-Student-ID-Generator](./04-Student-ID-Generator) | Student ID Generator | String arrays, `for`, `foreach`, slicing | Pending |
 | [05-Array-Right-Rotation](./05-Array-Right-Rotation) | Right Array Rotation | In-place shifting, nested `while` / `for` | Pending |
 | [06-Grades-Statistics](./06-Grades-Statistics) | Class Grades & Statistics | `foreach`, integer division `switch`, `Math` | Pending |
@@ -54,3 +54,31 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 - **02-Max-Adjacent-Gap:** Validates integer inputs using `int.TryParse` in a `do-while` loop, populates a 1D array, and computes the maximum positive difference between adjacent elements using `Math.Max` and `Math.Min`.
 
    <img width="795" height="512" alt="MaxGap" src="https://github.com/user-attachments/assets/cf2759fd-df1f-4635-a43b-c5315e81ce43" />
+   
+- **03-Digital-Wallet:** Simulates an interactive wallet starting with a balance of `1000` using a `while` loop and `switch` statement, validating positive amounts and tracking transaction extremes via `Math.Max` and `Math.Min`.
+
+  *Main Screen:*
+
+   <img width="832" height="436" alt="Main_Screen" src="https://github.com/user-attachments/assets/3ad5e9da-ddd1-461d-8d67-b3fdc6fed7bd" />
+
+  *Deposit Screen:*
+  
+   <img width="921" height="576" alt="Deposit_Screen" src="https://github.com/user-attachments/assets/632376f9-6bb3-4b19-a5d8-b77aa02f0666" />
+
+  *Withdraw Screen:*
+
+   <img width="998" height="462" alt="WithdrawScreen_Fail" src="https://github.com/user-attachments/assets/e314e2c0-1208-4ce2-aebf-01627ad6afe5" />
+
+   <img width="832" height="469" alt="WithdrawScreen_Done" src="https://github.com/user-attachments/assets/db3ebf32-5f38-45cf-b939-d4603a864c6a" />
+
+  *Display Results:*
+
+   <img width="892" height="602" alt="Display_Results" src="https://github.com/user-attachments/assets/e92d3413-9b9b-45c1-9747-665ae02aee30" />
+
+  *End Screen:*
+
+   <img width="716" height="485" alt="EndScreen" src="https://github.com/user-attachments/assets/ec318dbf-1cd1-450b-856a-3c13638ee0da" />
+
+
+
+
