@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="01-Email-Parser/01-Email-Parser.csproj" />
   <Project Path="02-Max-Adjacent-Gap/02-Max-Adjacent-Gap.csproj" />
+  <Project Path="03-Digital-Wallet/03-Digital-Wallet.csproj" />
 </Solution>
