@@ -13,13 +13,13 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 | [01-Email-Parser](./01-Email-Parser) | Email Parts Analyzer | `IndexOf`, `Substring`, `string.Concat` | Completed |
 | [02-Max-Adjacent-Gap](./02-Max-Adjacent-Gap) | Maximum Adjacent Difference | 1D Arrays, `for`, `Math.Max` / `Math.Min` | Completed |
 | [03-Digital-Wallet](./03-Digital-Wallet) | Interactive Digital Wallet | State loop (`while`), `switch`, `Math` | Completed |
-| [04-Student-ID-Generator](./04-Student-ID-Generator) | Student ID Generator | String arrays, `for`, `foreach`, slicing | Completed |
+| [04-Student-ID-Generator](./04-Student-ID-Generator) | Student ID Generator | String arrays, `for`, slicing | Completed |
 | [05-Array-Right-Rotation](./05-Array-Right-Rotation) | Right Array Rotation | In-place shifting, nested `while` / `for` | Completed |
 | [06-Grades-Statistics](./06-Grades-Statistics) | Class Grades & Statistics | `foreach`, integer division `switch`, `Math` | Completed |
 | [07-Password-Validator](./07-Password-Validator) | Attempt-Limited Password Check | Retry loop (`while`), `IndexOf` validation | Completed |
 | [08-Word-Occurrence-Counter](./08-Word-Occurrence-Counter) | Word Frequency Counter | Iterative string slicing (`IndexOf`, `Substring`) | Compleated |
 | [09-Alternating-Array-Merge](./09-Alternating-Array-Merge) | Alternating Array Merger | Multi-array indexing, parity summation | Completed |
-| [10-Invoice-Processor](./10-Invoice-Processor) | Tiered Discount Invoice | Delimiter parsing, `switch`, aggregations | In Progress |
+| [10-Invoice-Processor](./10-Invoice-Processor) | Tiered Discount Invoice | Delimiter parsing, `switch`, aggregations | Completed |
 
 ## Technical Focus
 
@@ -102,3 +102,16 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 - **09-Alternating-Array-Merge:** Reads two 4-element integer arrays (`A` and `B`), interleaves them into an 8-element array (`C`) using `for` loop index mapping, prints the merged elements via `foreach`, and calculates even-index and odd-index sums.
 
     <img width="1013" height="773" alt="Alternating-Array-Merger" src="https://github.com/user-attachments/assets/37706fdf-8240-49d1-a850-9d01ca6ed670" />
+
+- **10-Invoice-Processor:** Validates discount tier selection (`A`, `B`, or `C`) using `char.TryParse` and a `switch` statement, parses `"Name:Price"` product strings via `IndexOf` and `Substring`, formats discounted items with `string.Concat`, and calculates total, highest, and lowest invoice prices using `Math.Max` and `Math.Min` in a structured console table.
+
+    * Status A 
+      <img width="946" height="831" alt="StatusA" src="https://github.com/user-attachments/assets/6ada6dbd-554e-4bba-8eab-5f71b9725711" />
+
+    * Status B 
+      <img width="1072" height="870" alt="StatusB" src="https://github.com/user-attachments/assets/5f5cf9c0-b960-450c-932c-606385c8f655" />
+
+    * Status C 
+      <img width="1012" height="863" alt="StatusC" src="https://github.com/user-attachments/assets/87b30981-e27a-4dd0-941f-adbd7c666dbc" />
+
+
