@@ -4,4 +4,5 @@
   <Project Path="03-Digital-Wallet/03-Digital-Wallet.csproj" />
   <Project Path="04-Student-ID-Generator/04-Student-ID-Generator.csproj" />
   <Project Path="05-Array-Right-Rotation/05-Array-Right-Rotation.csproj" />
+  <Project Path="06-Grades-Statistics/06-Grades-Statistics.csproj" />
 </Solution>
