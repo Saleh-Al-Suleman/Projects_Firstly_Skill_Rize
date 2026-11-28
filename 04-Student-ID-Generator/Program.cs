@@ -94,7 +94,7 @@ class Program
 
     static void Main(string[] args)
     {
-        string[] ArrayName = new string[1];
+        string[] ArrayName = new string[4];
         string[] ArrayID = new string[ArrayName.Length];
 
         FillArrayNames(ArrayName);
