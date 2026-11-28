@@ -13,8 +13,8 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 | [01-Email-Parser](./01-Email-Parser) | Email Parts Analyzer | `IndexOf`, `Substring`, `string.Concat` | Completed |
 | [02-Max-Adjacent-Gap](./02-Max-Adjacent-Gap) | Maximum Adjacent Difference | 1D Arrays, `for`, `Math.Max` / `Math.Min` | Completed |
 | [03-Digital-Wallet](./03-Digital-Wallet) | Interactive Digital Wallet | State loop (`while`), `switch`, `Math` | Completed |
-| [04-Student-ID-Generator](./04-Student-ID-Generator) | Student ID Generator | String arrays, `for`, `foreach`, slicing | Pending |
-| [05-Array-Right-Rotation](./05-Array-Right-Rotation) | Right Array Rotation | In-place shifting, nested `while` / `for` | Pending |
+| [04-Student-ID-Generator](./04-Student-ID-Generator) | Student ID Generator | String arrays, `for`, `foreach`, slicing | Completed |
+| [05-Array-Right-Rotation](./05-Array-Right-Rotation) | Right Array Rotation | In-place shifting, nested `while` / `for` | In Progress |
 | [06-Grades-Statistics](./06-Grades-Statistics) | Class Grades & Statistics | `foreach`, integer division `switch`, `Math` | Pending |
 | [07-Password-Validator](./07-Password-Validator) | Attempt-Limited Password Check | Retry loop (`while`), `IndexOf` validation | Pending |
 | [08-Word-Occurrence-Counter](./08-Word-Occurrence-Counter) | Word Frequency Counter | Iterative string slicing (`IndexOf`, `Substring`) | Pending |
@@ -79,6 +79,8 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 
    <img width="716" height="485" alt="EndScreen" src="https://github.com/user-attachments/assets/ec318dbf-1cd1-450b-856a-3c13638ee0da" />
 
+- **04-Student-ID-Generator:** Validates non-empty student names using `string.IsNullOrWhiteSpace`, parses first and last names via `IndexOf` and `Substring`, safely extracts up to 3 prefix characters using `Math.Min`, formats IDs with `string.Concat`, and displays the results in a structured console table.
 
+  <img width="676" height="864" alt="ID_Generator" src="https://github.com/user-attachments/assets/9c0d158e-52ae-4d9c-ae2d-193c42514a80" />
 
 
