@@ -6,4 +6,5 @@
   <Project Path="05-Array-Right-Rotation/05-Array-Right-Rotation.csproj" />
   <Project Path="06-Grades-Statistics/06-Grades-Statistics.csproj" />
   <Project Path="07-Password-Validator/07-Password-Validator.csproj" />
+  <Project Path="08-Word-Occurrence-Counter/08-Word-Occurrence-Counter.csproj" />
 </Solution>
