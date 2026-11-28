@@ -17,8 +17,8 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 | [05-Array-Right-Rotation](./05-Array-Right-Rotation) | Right Array Rotation | In-place shifting, nested `while` / `for` | Completed |
 | [06-Grades-Statistics](./06-Grades-Statistics) | Class Grades & Statistics | `foreach`, integer division `switch`, `Math` | Completed |
 | [07-Password-Validator](./07-Password-Validator) | Attempt-Limited Password Check | Retry loop (`while`), `IndexOf` validation | Completed |
-| [08-Word-Occurrence-Counter](./08-Word-Occurrence-Counter) | Word Frequency Counter | Iterative string slicing (`IndexOf`, `Substring`) | In Progress |
-| [09-Alternating-Array-Merge](./09-Alternating-Array-Merge) | Alternating Array Merger | Multi-array indexing, parity summation | Pending |
+| [08-Word-Occurrence-Counter](./08-Word-Occurrence-Counter) | Word Frequency Counter | Iterative string slicing (`IndexOf`, `Substring`) | Compleated |
+| [09-Alternating-Array-Merge](./09-Alternating-Array-Merge) | Alternating Array Merger | Multi-array indexing, parity summation | In Progress |
 | [10-Invoice-Processor](./10-Invoice-Processor) | Tiered Discount Invoice | Delimiter parsing, `switch`, aggregations | Pending |
 
 ## Technical Focus
@@ -94,3 +94,8 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 - **07-Password-Validator:** Enforces a 3-attempt limit via a `while` loop, validates minimum length (8), required special characters (`@` or `#`), and absence of spaces using `IndexOf`, and locks the account upon exhausting attempts.
 
     <img width="1028" height="646" alt="PasswordValidator" src="https://github.com/user-attachments/assets/7aefecb1-2ede-41ff-a482-91bb4b37eb88" />
+
+- **08-Word-Occurrence-Counter:** Validates non-empty sentence and search word inputs, counts word frequency iteratively using a `while` loop with `IndexOf` and `Substring` slicing, and outputs either the total occurrences or `Not Found`.
+
+    <img width="1485" height="306" alt="Word-Occurrence_Counter" src="https://github.com/user-attachments/assets/33f1ed08-5e76-48a9-8f8e-3c491416fd75" />
+
