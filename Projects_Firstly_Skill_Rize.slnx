@@ -8,4 +8,5 @@
   <Project Path="07-Password-Validator/07-Password-Validator.csproj" />
   <Project Path="08-Word-Occurrence-Counter/08-Word-Occurrence-Counter.csproj" />
   <Project Path="09-Alternating-Array-Merge/09-Alternating-Array-Merge.csproj" />
+  <Project Path="10-Invoice-Processor/10-Invoice-Processor.csproj" />
 </Solution>
