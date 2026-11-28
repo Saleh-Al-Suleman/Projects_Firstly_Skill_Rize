@@ -16,8 +16,8 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 | [04-Student-ID-Generator](./04-Student-ID-Generator) | Student ID Generator | String arrays, `for`, `foreach`, slicing | Completed |
 | [05-Array-Right-Rotation](./05-Array-Right-Rotation) | Right Array Rotation | In-place shifting, nested `while` / `for` | Completed |
 | [06-Grades-Statistics](./06-Grades-Statistics) | Class Grades & Statistics | `foreach`, integer division `switch`, `Math` | Completed |
-| [07-Password-Validator](./07-Password-Validator) | Attempt-Limited Password Check | Retry loop (`while`), `IndexOf` validation | In Progress |
-| [08-Word-Occurrence-Counter](./08-Word-Occurrence-Counter) | Word Frequency Counter | Iterative string slicing (`IndexOf`, `Substring`) | Pending |
+| [07-Password-Validator](./07-Password-Validator) | Attempt-Limited Password Check | Retry loop (`while`), `IndexOf` validation | Completed |
+| [08-Word-Occurrence-Counter](./08-Word-Occurrence-Counter) | Word Frequency Counter | Iterative string slicing (`IndexOf`, `Substring`) | In Progress |
 | [09-Alternating-Array-Merge](./09-Alternating-Array-Merge) | Alternating Array Merger | Multi-array indexing, parity summation | Pending |
 | [10-Invoice-Processor](./10-Invoice-Processor) | Tiered Discount Invoice | Delimiter parsing, `switch`, aggregations | Pending |
 
@@ -90,3 +90,7 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 - **06-Grades-Statistics:** Validates 8 student grades within `[0-100]`, classifies scores via a `foreach` loop and integer-division `switch`, computes class extremes (`Math.Max`/`Math.Min`) and passing average, and displays a formatted summary table.
 
    <img width="822" height="724" alt="ClassGrades" src="https://github.com/user-attachments/assets/df281368-2152-4d7a-a12b-2495230f30e9" />
+
+- **07-Password-Validator:** Enforces a 3-attempt limit via a `while` loop, validates minimum length (8), required special characters (`@` or `#`), and absence of spaces using `IndexOf`, and locks the account upon exhausting attempts.
+
+    <img width="1028" height="646" alt="PasswordValidator" src="https://github.com/user-attachments/assets/7aefecb1-2ede-41ff-a482-91bb4b37eb88" />
