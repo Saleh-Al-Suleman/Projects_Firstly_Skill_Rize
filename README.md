@@ -18,8 +18,8 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 | [06-Grades-Statistics](./06-Grades-Statistics) | Class Grades & Statistics | `foreach`, integer division `switch`, `Math` | Completed |
 | [07-Password-Validator](./07-Password-Validator) | Attempt-Limited Password Check | Retry loop (`while`), `IndexOf` validation | Completed |
 | [08-Word-Occurrence-Counter](./08-Word-Occurrence-Counter) | Word Frequency Counter | Iterative string slicing (`IndexOf`, `Substring`) | Compleated |
-| [09-Alternating-Array-Merge](./09-Alternating-Array-Merge) | Alternating Array Merger | Multi-array indexing, parity summation | In Progress |
-| [10-Invoice-Processor](./10-Invoice-Processor) | Tiered Discount Invoice | Delimiter parsing, `switch`, aggregations | Pending |
+| [09-Alternating-Array-Merge](./09-Alternating-Array-Merge) | Alternating Array Merger | Multi-array indexing, parity summation | Completed |
+| [10-Invoice-Processor](./10-Invoice-Processor) | Tiered Discount Invoice | Delimiter parsing, `switch`, aggregations | In Progress |
 
 ## Technical Focus
 
@@ -99,3 +99,6 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 
     <img width="1485" height="306" alt="Word-Occurrence_Counter" src="https://github.com/user-attachments/assets/33f1ed08-5e76-48a9-8f8e-3c491416fd75" />
 
+- **09-Alternating-Array-Merge:** Reads two 4-element integer arrays (`A` and `B`), interleaves them into an 8-element array (`C`) using `for` loop index mapping, prints the merged elements via `foreach`, and calculates even-index and odd-index sums.
+
+    <img width="1013" height="773" alt="Alternating-Array-Merger" src="https://github.com/user-attachments/assets/37706fdf-8240-49d1-a850-9d01ca6ed670" />
