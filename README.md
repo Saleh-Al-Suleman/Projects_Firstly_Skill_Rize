@@ -10,7 +10,7 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 
 | Project Directory | Problem Title | Key Techniques | Status |
 | :--- | :--- | :--- | :---: |
-| [01-Email-Parser](./01-Email-Parser) | Email Parts Analyzer | `IndexOf`, `Substring`, `string.Concat` | Pending |
+| [01-Email-Parser](./01-Email-Parser) | Email Parts Analyzer | `IndexOf`, `Substring`, `string.Concat` | Completed |
 | [02-Max-Adjacent-Gap](./02-Max-Adjacent-Gap) | Maximum Adjacent Difference | 1D Arrays, `for`, `Math.Max` / `Math.Min` | Pending |
 | [03-Digital-Wallet](./03-Digital-Wallet) | Interactive Digital Wallet | State loop (`while`), `switch`, `Math` | Pending |
 | [04-Student-ID-Generator](./04-Student-ID-Generator) | Student ID Generator | String arrays, `for`, `foreach`, slicing | Pending |
@@ -48,4 +48,7 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 
 > Screenshots and sample console outputs will be added here as each project is implemented and verified.
 
-- **01-Email-Parser:** *In progress*
+- **01-Email-Parser:** Validates email format using `IndexOf` and extracts the username, domain, and extension via `Substring`.
+ *(<img width="1121" height="568" alt="Email_Parser" src="https://github.com/user-attachments/assets/4aa0c2c6-0bd9-42ab-b949-56f4ca781338" />
+)*
+
