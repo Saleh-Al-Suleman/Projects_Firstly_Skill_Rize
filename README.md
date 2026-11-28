@@ -14,8 +14,8 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 | [02-Max-Adjacent-Gap](./02-Max-Adjacent-Gap) | Maximum Adjacent Difference | 1D Arrays, `for`, `Math.Max` / `Math.Min` | Completed |
 | [03-Digital-Wallet](./03-Digital-Wallet) | Interactive Digital Wallet | State loop (`while`), `switch`, `Math` | Completed |
 | [04-Student-ID-Generator](./04-Student-ID-Generator) | Student ID Generator | String arrays, `for`, `foreach`, slicing | Completed |
-| [05-Array-Right-Rotation](./05-Array-Right-Rotation) | Right Array Rotation | In-place shifting, nested `while` / `for` | In Progress |
-| [06-Grades-Statistics](./06-Grades-Statistics) | Class Grades & Statistics | `foreach`, integer division `switch`, `Math` | Pending |
+| [05-Array-Right-Rotation](./05-Array-Right-Rotation) | Right Array Rotation | In-place shifting, nested `while` / `for` | Completed |
+| [06-Grades-Statistics](./06-Grades-Statistics) | Class Grades & Statistics | `foreach`, integer division `switch`, `Math` | In Progress |
 | [07-Password-Validator](./07-Password-Validator) | Attempt-Limited Password Check | Retry loop (`while`), `IndexOf` validation | Pending |
 | [08-Word-Occurrence-Counter](./08-Word-Occurrence-Counter) | Word Frequency Counter | Iterative string slicing (`IndexOf`, `Substring`) | Pending |
 | [09-Alternating-Array-Merge](./09-Alternating-Array-Merge) | Alternating Array Merger | Multi-array indexing, parity summation | Pending |
@@ -83,4 +83,7 @@ This repository serves as a structured log of my solutions to the **Skill Rize**
 
   <img width="676" height="864" alt="ID_Generator" src="https://github.com/user-attachments/assets/9c0d158e-52ae-4d9c-ae2d-193c42514a80" />
 
+- **05-Array-Right-Rotation:** Validates integer inputs using `int.TryParse`, performs in-place right array rotation over `k` steps using a `while` loop and reverse `for` shifting, and prints the rotated elements via `foreach`.
+
+   <img width="799" height="859" alt="Right_RotationArray" src="https://github.com/user-attachments/assets/451515eb-655e-446c-977c-cc4658a1f7f0" />
 
