@@ -21,6 +21,7 @@ class Program
         Console.WriteLine("[4] Exit");
         Console.WriteLine("==========================================");
     }
+
     /// <summary>
     /// Prompts the user repeatedly until a valid positive number greater than zero is entered.
     /// </summary>
@@ -51,20 +52,32 @@ class Program
     /// <param name="amount">The valid transaction amount to evaluate.</param>
     static void UpdateStatus(double amount)
     {
-        _MaxOperation = Math.Max(_MaxOperation, amount);
-        _MinOperation = Math.Min(_MinOperation, amount);
+        double absAmount = Math.Abs(amount);
+        _MaxOperation = Math.Max(_MaxOperation, absAmount);
+        _MinOperation = Math.Min(_MinOperation, absAmount);
         _HasOperations = true;
     }
+
+    /// <summary>
+    /// Applies a transaction amount (positive for deposit, negative for withdrawal) to the balance and updates statistics.
+    /// </summary>
+    /// <param name="amount">The signed transaction amount to apply.</param>
+    static void ApplyTransaction(double amount)
+    {
+        _Balance += amount;
+        UpdateStatus(amount);
+    }
+
     /// <summary>
     /// Processes a deposit operation by adding a valid positive amount to the current balance.
     /// </summary>
     static void DepositAmount()
     {
         double Amount = ReadPositiveAmount("Please enter amount you want to deposit: ");
-        _Balance += Amount;
-        UpdateStatus(Amount);
-        Console.WriteLine("Deposited: {0} (Balance: {1})",Amount,_Balance);
+        ApplyTransaction(Amount);
+        Console.WriteLine("Deposited: {0} (Balance: {1})", Amount, _Balance);
     }
+
     /// <summary>
     /// Processes a withdrawal operation if the requested amount does not exceed the current balance.
     /// </summary>
@@ -72,13 +85,12 @@ class Program
     {
         double Amount = ReadPositiveAmount("Please enter amount you want to Withdraw: ");
         if (Amount > _Balance)
-        { 
-            Console.WriteLine("Error......! Insufficient funds. Your current balance is" + _Balance);
+        {
+            Console.WriteLine("Error......! Insufficient funds. Your current balance is " + _Balance);
         }
         else
         {
-            _Balance -= Amount;
-            UpdateStatus(Amount);
+            ApplyTransaction(Amount * -1);
             Console.WriteLine("Withdrawn: {0} (Balance: {1})", Amount, _Balance);
         }
     }
@@ -99,6 +111,7 @@ class Program
         }
         Console.WriteLine("------------------------------------------");
     }
+
     /// <summary>
     /// Prompts the user repeatedly until a valid numeric menu choice is entered.
     /// </summary>
@@ -113,6 +126,7 @@ class Program
         } while (!short.TryParse(Console.ReadLine(), out Choice));
         return Choice;
     }
+
     /// <summary>
     /// Pauses console execution until the user presses Enter, then clears the screen.
     /// </summary>
@@ -122,6 +136,7 @@ class Program
         Console.ReadLine();
         Console.Clear();
     }
+
     /// <summary>
     /// Displays the exit banner when the user terminates the application.
     /// </summary>
@@ -131,18 +146,19 @@ class Program
         Console.WriteLine("\t\tGoodbye!");
         Console.WriteLine("\t=============================\n");
     }
+
     /// <summary>
     /// Runs the main application loop, handling menu navigation and user selections.
     /// </summary>
     static void Start()
     {
         short choice = 0;
-        while(choice!=4)
+        while (choice != 4)
         {
             ShowMenu();
             choice = ReadChoice("choice here: ");
 
-            if (choice <= 0 || choice > 4) 
+            if (choice <= 0 || choice > 4)
             {
                 Console.WriteLine("Error......! Please enter a valid option [1-4].");
                 PauseScreen();
